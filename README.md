@@ -14,6 +14,9 @@ A curated list of **free online developer tools** that help you debug faster, bu
 
 ## 🧰 JSON Tools
 
+- BestJSON → https://bestjson.com/  
+  Format, validate, and minify JSON locally in the browser without an account.
+
 - JSON Formatter → https://toolhub.fyi/tool/json-formatter  
   Format, validate, and beautify JSON instantly.
 
